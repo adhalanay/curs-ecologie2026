@@ -127,8 +127,6 @@ end
 # ╔═╡ a1b2c3d4-0001-4a00-8000-000000000001
 md"""
 # 🌌 Cursul 10 — Sisteme conservative și bifurcații locale
-
-**Durata estimată:** 100 minute
 """
 
 # ╔═╡ d170bbd0-55ac-44ef-b4b4-325eccafdd71
