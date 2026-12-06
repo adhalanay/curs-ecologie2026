@@ -4,7 +4,7 @@
 #> [frontmatter]
 #> title = "Cursul XIII"
 #> description = "Legea numerelor mari și teorema limită centrală"
-#>
+#> 
 #>     [[frontmatter.author]]
 #>     name = "Andrei Halanay"
 
@@ -90,7 +90,10 @@ Variabilele aleatoare ``X`` și ``Y`` sînt **independente** dacă evenimentele 
 
 **Media și varianța unei sume.**
 ```math
-E[X + Y] = E[X] + E[Y] \quad \text{(întotdeauna)}, \qquad \mathrm{Var}[X + Y] = \mathrm{Var}[X] + \mathrm{Var}[Y] \quad \text{(dacă } X, Y \text{ sînt independente)} .
+E[X + Y] = E[X] + E[Y] \quad \text{(întotdeauna)},
+```
+```math
+\mathrm{Var}[X + Y] = \mathrm{Var}[X] + \mathrm{Var}[Y] \quad \text{(dacă } X, Y \text{ sînt independente)} .
 ```
 Se adună **varianțele**, nu deviațiile standard: ``\sigma_{X+Y} = \sqrt{\sigma_X^2 + \sigma_Y^2}``.
 
