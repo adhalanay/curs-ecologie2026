@@ -440,7 +440,7 @@ end
 md"""
 ### 🤔 Ce am observat?
 * Pentru ``N`` mic frecvențele diferă mult de la o simulare la alta: din ``10`` descendenți pot fi ``0``, ``2`` sau ``5`` de tip ``aa``. Mendel a putut formula legile eredității pentru că a numărat mii de plante.
-* Cînd ``n`` crește, frecvența relativă a lui ``aa`` se stabilizează în jurul lui ``0.25``, iar abaterile scad aproximativ ca ``1/\sqrt{n}``: de ``100`` de ori mai multe date dau o precizie de ``10`` ori mai bună. Acest fenomen, **legea numerelor mari**, va fi enunțat precis în Cursul 12.
+* Cînd ``n`` crește, frecvența relativă a lui ``aa`` se stabilizează în jurul lui ``0.25``, iar abaterile scad aproximativ ca ``1/\sqrt{n}``: de ``100`` de ori mai multe date dau o precizie de ``10`` ori mai bună. Acest fenomen, **legea numerelor mari**, va fi enunțat precis în Cursul 13.
 
 ### 4.2. Probabilitate condiționată
 Dacă știm că s-a produs evenimentul ``F``, spațiul de selecție se restrînge la ``F``. **Probabilitatea lui ``E`` condiționată de ``F``** este
@@ -599,7 +599,7 @@ md"""
 ### 🤔 Ce am observat?
 * Valorile cele mai probabile sînt în jurul mediei ``n\,p``. Pentru ``p = 0.5`` distribuția este simetrică; pentru ``p`` aproape de ``0`` sau de ``1`` este asimetrică.
 * Cu cît ``R`` este mai mare, cu atît punctele (frecvențele) sînt mai aproape de bare (probabilitățile), ca la simularea lui Mendel.
-* Pentru ``n`` mare, oricare ar fi ``p``, barele iau forma unui **clopot**: distribuția normală din secțiunea următoare. Explicația, **teorema limită centrală**, este în Cursul 12.
+* Pentru ``n`` mare, oricare ar fi ``p``, barele iau forma unui **clopot**: distribuția normală din secțiunea următoare. Explicația, **teorema limită centrală**, este în Cursul 13.
 
 ### ✅ Verificare rapidă
 Pentru familia cu ``4`` copii și ``p = \frac14``: care este probabilitatea ca niciun copil să nu fie bolnav? Dar ca cel puțin unul să fie bolnav?
@@ -693,7 +693,7 @@ md"""
 | **Binomiala** | ``P(X = k) = \binom{n}{k}p^k(1 - p)^{n - k}`` | germinarea semințelor |
 | **Normala** | ``P(a \le X \le b) = \int_a^b f(x)\,dx`` | masa corporală |
 
-- 🔭 În Cursul 12 vom defini precis variabilele aleatoare discrete și continue și vom studia alte distribuții (Poisson, geometrică, exponențială, Weibull), **legea numerelor mari** și **teorema limită centrală**.
+- 🔭 În Cursul 12 vom defini precis variabilele aleatoare discrete și continue și vom studia alte distribuții (Poisson, geometrică, exponențială, Weibull); în Cursul 13, **legea numerelor mari** și **teorema limită centrală**.
 
 ---
 ### ✍️ Exerciții
