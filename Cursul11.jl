@@ -4,7 +4,7 @@
 #> [frontmatter]
 #> title = "Cursul XI"
 #> description = "Statistică descriptivă și probabilități"
-#>
+#> 
 #>     [[frontmatter.author]]
 #>     name = "Andrei Halanay"
 
@@ -466,7 +466,7 @@ Dacă evenimentele ``F_1, F_2, \dots, F_k`` nu se pot produce simultan și unul 
 ```math
 P(E) = P(E \mid F_1)\,P(F_1) + P(E \mid F_2)\,P(F_2) + \dots + P(E \mid F_k)\,P(F_k) .
 ```
-*Exemplu:* un bărbat bolnav de Huntington are o femeie sănătoasă (``aa``). Să presupunem că el este ``AA`` cu probabilitatea ``0.05`` și ``Aa`` cu probabilitatea ``0.95``. Dacă este ``AA``, copilul primește sigur ``A`` și este bolnav; dacă este ``Aa``, copilul este bolnav cu probabilitatea ``\frac12``. Deci
+*Exemplu:* un bărbat bolnav de Huntington are o soție sănătoasă (``aa``). Să presupunem că el este ``AA`` cu probabilitatea ``0.05`` și ``Aa`` cu probabilitatea ``0.95``. Dacă este ``AA``, copilul primește sigur ``A`` și este bolnav; dacă este ``Aa``, copilul este bolnav cu probabilitatea ``\frac12``. Deci
 ```math
 P(\text{copil bolnav}) = 1 \cdot 0.05 + \frac12 \cdot 0.95 = 0.525 .
 ```
