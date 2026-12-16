@@ -4,7 +4,7 @@
 #> [frontmatter]
 #> title = "Cursul XII"
 #> description = "Variabile aleatoare discrete și continue"
-#>
+#> 
 #>     [[frontmatter.author]]
 #>     name = "Andrei Halanay"
 
